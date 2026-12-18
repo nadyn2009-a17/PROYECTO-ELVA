@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turismo Conchucos | Reservas</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body class="pagina-reservas">
+
+    <header class="encabezado">
+        <h1>Planifica tu Viaje Guiado</h1>
+        <h2>Organiza tu recorrido y solicita una cotización con nuestros guías locales</h2>
+    </header>
+
+    <nav class="menu">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="rutas.html">Destinos</a></li>
+            <li><a href="galeria.html">Multimedia</a></li>
+            <li><a href="formulario.html" class="activo">Reservas</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+        </ul>
+    </nav>
+
+    <main class="contenedor">
+
+        <section class="seccion">
+            <h2>Organiza tu Excursión</h2>
+            <div class="cuadricula-tres">
+                <article class="tarjeta">
+                    <div class="tarjeta-cuerpo">
+                        <h3>¿Por qué planificar?</h3>
+                        <p>
+                            Al organizar tu viaje con anticipación puedes comparar alojamientos, transporte y
+                            actividades para disfrutar el recorrido sin contratiempos.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Laguna_69,_Yungay_-_Huaraz_-_Per%C3%BA.jpg?width=800"
+                         alt="Paisaje de laguna turquesa en Áncash">
+                </article>
+
+                <article class="tarjeta">
+                    <div class="tarjeta-cuerpo">
+                        <h3>Datos clave del itinerario</h3>
+                        <p>
+                            Un buen planificador reúne tus datos de contacto, el destino principal, la modalidad de
+                            servicio y las fechas estimadas para coordinar mejor el paseo.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="seccion">
+            <h2>Registro de Excursión</h2>
+            <p class="texto-centro">
+                Completa el siguiente formulario para cotizar un paquete personalizado con nuestros guías locales:
+            </p>
+
+            <form class="formulario-reserva" action="#" method="post">
+                <fieldset>
+                    <legend>1. Datos del Visitante</legend>
+
+                    <div class="fila-formulario">
+                        <div class="grupo-campo">
+                            <label for="nombres">Nombres:</label>
+                            <input type="text" id="nombres" name="nombres" placeholder="Ej. Ana María" required>
+                        </div>
+
+                        <div class="grupo-campo">
+                            <label for="apellidos">Apellidos:</label>
+                            <input type="text" id="apellidos" name="apellidos" placeholder="Ej. Torres López" required>
+                        </div>
+                    </div>
+
+                    <div class="fila-formulario">
+                        <div class="grupo-campo">
+                            <label for="dni">DNI:</label>
+                            <input type="text" id="dni" name="dni" placeholder="8 dígitos" maxlength="8" required>
+                        </div>
+
+                        <div class="grupo-campo">
+                            <label for="telefono">Teléfono / WhatsApp:</label>
+                            <input type="tel" id="telefono" name="telefono" placeholder="Ej. 987654321" maxlength="9" required>
+                        </div>
+
+                        <div class="grupo-campo">
+                            <label for="fecha">Fecha de nacimiento:</label>
+                            <input type="date" id="fecha" name="fecha" required>
+                        </div>
+                    </div>
+
+                    <div class="fila-formulario">
+                        <div class="grupo-campo">
+                            <label for="correo">Correo electrónico:</label>
+                            <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
+                        </div>
+
+                        <div class="grupo-campo">
+                            <label for="direccion">Ciudad / Dirección:</label>
+                            <input type="text" id="direccion" name="direccion" placeholder="Ej. Chimbote, Áncash">
+                        </div>
+                    </div>
+
+                    <div class="grupo-campo">
+                        <label for="dni_imagen">Foto del DNI (opcional, para registro de ingreso):</label>
+                        <input type="file" id="dni_imagen" name="dni_imagen" accept="image/*">
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>2. Detalles de tu Viaje</legend>
+
+                    <div class="fila-formulario">
+                        <div class="grupo-campo">
+                            <label for="provincia">Destino principal:</label>
+                            <select id="provincia" name="provincia" required>
+                                <option value="">-- Selecciona una ruta --</option>
+                                <optgroup label="Provincia de Huari">
+                                    <option value="chavin">Monumento Arqueológico de Chavín</option>
+                                    <option value="purhuay">Laguna de Purhuay</option>
+                                </optgroup>
+                                <optgroup label="Provincia de Asunción">
+                                    <option value="chacas">Santuario y Talleres de Chacas</option>
+                                </optgroup>
+                                <optgroup label="Provincia de Pomabamba">
+                                    <option value="chimay">Baños Termales de Chimay</option>
+                                </optgroup>
+                            </select>
+                        </div>
+
+                        <div class="grupo-campo">
+                            <label for="duracion">Duración del tour:</label>
+                            <select id="duracion" name="duracion" required>
+                                <option value="">-- Elige una opción --</option>
+                                <option value="full_day">Full Day (1 día)</option>
+                                <option value="2d1n">2 días / 1 noche</option>
+                                <option value="3d2n">3 días / 2 noches</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="fila-formulario">
+                        <div class="grupo-campo">
+                            <label for="fecha_viaje">Fecha estimada de salida:</label>
+                            <input type="date" id="fecha_viaje" name="fecha_viaje" required>
+                        </div>
+
+                        <div class="grupo-campo">
+                            <label for="personas">Cantidad de personas:</label>
+                            <input type="number" id="personas" name="personas" min="1" max="30" value="1" required>
+                        </div>
+
+                        <div class="grupo-campo">
+                            <label for="presupuesto">Presupuesto aproximado (S/):</label>
+                            <input type="number" id="presupuesto" name="presupuesto" min="50" step="10" placeholder="Ej. 250">
+                        </div>
+                    </div>
+
+                    <div class="grupo-campo">
+                        <label>Tipo de servicio solicitado:</label>
+                        <div class="grupo-opciones grupo-horizontal">
+                            <label class="opcion-input" for="srv_compartido">
+                                <input type="radio" id="srv_compartido" name="servicio" value="compartido" checked>
+                                Tour colectivo compartido
+                            </label>
+                            <label class="opcion-input" for="srv_privado">
+                                <input type="radio" id="srv_privado" name="servicio" value="privado">
+                                Movilidad privada exclusiva
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="grupo-campo">
+                        <label>Servicios adicionales opcionales:</label>
+                        <div class="grupo-opciones grupo-horizontal">
+                            <label class="opcion-input" for="extra_guia">
+                                <input type="checkbox" id="extra_guia" name="extras" value="guia">
+                                Guía turístico
+                            </label>
+                            <label class="opcion-input" for="extra_almuerzo">
+                                <input type="checkbox" id="extra_almuerzo" name="extras" value="almuerzo">
+                                Almuerzo típico
+                            </label>
+                            <label class="opcion-input" for="extra_hospedaje">
+                                <input type="checkbox" id="extra_hospedaje" name="extras" value="hospedaje">
+                                Recomendación de hospedaje
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="grupo-campo">
+                        <label for="comentarios">Comentarios o requerimientos especiales:</label>
+                        <textarea id="comentarios" name="comentarios" rows="4" placeholder="Cuéntanos si viajas con niños, adultos mayores o tienes alguna preferencia de horario..."></textarea>
+                    </div>
+
+                    <div class="grupo-botones botones-centro">
+                        <button type="submit" class="btn btn-primario">Solicitar Reserva</button>
+                        <button type="reset" class="btn btn-secundario">Limpiar Formulario</button>
+                    </div>
+                </fieldset>
+            </form>
+        </section>
+
+        <section class="seccion">
+            <h2>Ubicación Referencial: Chavín de Huántar</h2>
+            <p class="texto-centro">
+                Ubica el punto de referencia principal en la vertiente oriental de la Cordillera Blanca:
+            </p>
+            <iframe
+                class="mapa-frame"
+                src="https://maps.google.com/maps?q=Chavin+de+Huantar,+Ancash,+Peru&t=&z=11&ie=UTF8&iwloc=&output=embed"
+                title="Mapa del Callejón de Conchucos y Chavín de Huántar"
+                loading="lazy">
+            </iframe>
+            <p class="pie-foto">Callejón de Conchucos — vertiente oriental de Áncash, Perú.</p>
+        </section>
+
+    </main>
+
+    <footer class="pie">
+        <p>&copy; 2026 Descubre Conchucos. Proyecto Escolar Sin Fines de Lucro.</p>
+    </footer>
+
+</body>
+</html>
